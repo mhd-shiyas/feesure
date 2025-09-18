@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "485396276592",
+    "project_id": "feesure-4c865",
+    "storage_bucket": "feesure-4c865.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485396276592:android:36f4882fd63fd8ac1f1bb5",
+        "android_client_info": {
+          "package_name": "com.collegepay.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSVMZNKvsGFBxf-xWWypq1BdBrsp2ZWIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
